@@ -1,4 +1,4 @@
-Guia de comandos – IC LEDIA
+Guia prático de comandos [G IC LEDIA 2026
 
 Elementos do grupo:
 - Afonso Rodrigues (40345)
