@@ -1,0 +1,5 @@
+Máquinas virtuais (Ficha 2)
+
+sudo apt update - atualiza a lista de pacotes disponíveis
+lsblk - mostra os discos, as partições e os pontos de montagem
+free -h - mostra a memória e a swap em unidades fáceis de ler
