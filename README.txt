@@ -1,4 +1,4 @@
-Guia prático de comandos de Linux e Git [G IC LEDIA 2026
+Guia pratico de comandos de Linux e Git - IC LEDIA 2026
 
 Elementos do grupo:
 - Afonso Rodrigues (40345)
