@@ -1,0 +1,5 @@
+Comandos de Git (Afonso)
+
+git switch - muda de ramo
+git merge - junta outro ramo ao ramo atual
+git log - mostra o historico de commits
