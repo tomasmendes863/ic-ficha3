@@ -3,3 +3,4 @@ Linha de comandos (Ficha 1)
 ls -l - lista os ficheiros da pasta atual com detalhes
 mkdir - cria uma pasta nova
 cp - copia ficheiros ou pastas
+pwd - mostra o caminho da pasta atual
