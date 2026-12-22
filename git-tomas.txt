@@ -3,3 +3,4 @@ Comandos de Git (Tomas Mendes)
 git status - mostra o estado dos ficheiros do repositorio
 git add - adiciona ficheiros a area de preparacao
 git commit - regista as alteracoes preparadas no historico
+git diff - mostra as alteracoes ainda nao preparadas
