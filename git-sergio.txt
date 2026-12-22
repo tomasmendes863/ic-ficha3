@@ -1,0 +1,5 @@
+Comandos de Git (Sergio)
+
+git diff - mostra as alteracoes ainda nao preparadas
+git restore - descarta alteracoes num ficheiro
+git revert - anula um commit criando um commit novo
