@@ -1,0 +1,5 @@
+Comandos de Git (Rafael)
+
+git clone - copia um repositorio remoto para o computador
+git pull - recebe e junta as novidades do repositorio remoto
+git push - envia os commits para o repositorio remoto
