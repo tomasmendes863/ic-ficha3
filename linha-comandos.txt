@@ -1,5 +1,5 @@
 Linha de comandos (Ficha 1)
 
 ls -l - lista os ficheiros da pasta atual com detalhes
-mkdir - cria um ficheiro novo
+mkdir - cria uma pasta nova
 cp - copia ficheiros ou pastas
